@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/e791b6b3-5401-4d52-a695-68128
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+"# Shorly-Admin" 
