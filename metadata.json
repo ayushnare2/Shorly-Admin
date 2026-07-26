@@ -1,0 +1,6 @@
+{
+  "name": "Shorly",
+  "description": "SaaS admin dashboard platform for managing NFC/QR AI review generation products and local businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
